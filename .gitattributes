@@ -1,0 +1,3 @@
+bundle/** -text
+*.mjs text eol=lf
+vcm-crew/fixture/package-lock.json -text
