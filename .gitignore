@@ -18,6 +18,9 @@
 !/.opencode/skills/vibe-code-mode/
 /.opencode/skills/vibe-code-mode/*
 !/.opencode/skills/vibe-code-mode/SKILL.md
+!/.opencode/commands/
+/.opencode/commands/*
+!/.opencode/commands/vibe-code-mode.md
 !/vcm-crew/
 /vcm-crew/*
 !/vcm-crew/fixture/
