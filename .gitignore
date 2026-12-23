@@ -11,6 +11,13 @@
 !/docs/superpowers/plans/
 /docs/superpowers/plans/*
 !/docs/superpowers/plans/2026-12-21-vcm-native-optimized.md
+!/.opencode/
+/.opencode/*
+!/.opencode/skills/
+/.opencode/skills/*
+!/.opencode/skills/vibe-code-mode/
+/.opencode/skills/vibe-code-mode/*
+!/.opencode/skills/vibe-code-mode/SKILL.md
 !/vcm-crew/
 /vcm-crew/*
 !/vcm-crew/fixture/
