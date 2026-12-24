@@ -106,7 +106,7 @@ Advanced is available separately on Agensi for $4.99 as a one-time purchase. It 
 | Structured handoff | — | ✓ |
 | **Price** | **Free** | **$4.99 once** |
 
-[Get Vibe Code Mode Advanced on Agensi](https://www.agensi.io/skills/vibe-code-mode-advanced)
+[Get Vibe Code Mode Advanced on Agensi — $4.99](https://www.agensi.io/skills/vibe-code-mode-advanced)
 
 Read [docs/advanced.md](docs/advanced.md) for Advanced capabilities and acknowledged limitations.
 
