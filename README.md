@@ -62,6 +62,8 @@ The skill works within your current mode and permissions: Plan mode plans withou
 
 ## See It in Action
 
+![Without vs with Vibe Code Mode: two approaches to one request — WITHOUT VCM rewrites unrelated code, adds unnecessary dependencies, says "Done", and hides uncertainty; WITH VCM keeps the fix scoped, reuses existing solutions, reports what was checked, and states what remains unverified](assets/before-after.svg)
+
 Using the Quick Start request on the Profile page, here is what good Basic behavior looks like (illustrative; responses vary by model):
 
 - The agent reads the Profile page and the Save handler before editing.

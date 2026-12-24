@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-labelledby="ba-title ba-desc">
+  <title id="ba-title">Without vs with Vibe Code Mode: two approaches to one request</title>
+  <desc id="ba-desc">A comparison illustration showing two columns side by side. Left column "Without VCM" in terracotta shows an agent that rewrites unrelated code, adds unnecessary dependencies, says Done without evidence, and hides uncertainty. Right column "With VCM" in emerald shows an agent that keeps the fix scoped, reuses existing solutions, reports what was checked, and states what remains unverified. Illustrative example; results vary by model.</desc>
+
+  <!-- Paper background -->
+  <rect width="1200" height="480" fill="#F6F4EE"/>
+
+  <!-- Top branch accent line (workflow.svg style) -->
+  <path d="M0 40 H1200" stroke="#DFDDD3" stroke-width="1" stroke-linecap="round"/>
+  <path d="M0 40 Q300 28 600 40 Q900 52 1200 40" fill="none" stroke="#D94B2B" stroke-width="0.75" stroke-opacity="0.25" stroke-dasharray="4 3"/>
+
+  <!-- Brand mark (small, left) -->
+  <g transform="translate(56 22)" opacity="0.3">
+    <use href="#branch-m"/>
+  </g>
+  <defs>
+    <g id="branch-m" transform="scale(0.3)">
+      <path d="M551 147 C550.7 141.7 521.5 150.5 504 143 C486.5 135.5 464.5 108.5 446 102 C427.5 95.5 409.8 97.8 393 104 C376.2 110.2 360 120.5 345 139 C330 157.5 303.3 200.8 303 215 C302.7 229.2 358.5 217.8 343 224 C327.5 230.2 244.5 249.5 210 252 C175.5 254.5 156.8 248 136 239 C115.2 230 92.8 197.8 85 198 C77.2 198.2 85.3 226.2 89 240 C92.7 253.8 93 263.7 107 281 C121 298.3 176.5 332.2 173 344 C169.5 355.8 88.3 343.5 86 352 C83.7 360.5 135 387.2 159 395 C183 402.8 208 401.2 230 399 C252 396.8 271.8 390.7 291 382 C310.2 373.3 327.3 362.5 345 347 C362.7 331.5 392.5 289.3 397 289 C401.5 288.7 381.3 330.2 372 345 C362.7 359.8 358.2 367 341 378 C323.8 389 289.5 404.5 269 411 C248.5 417.5 218 413 218 417 C218 421 257.7 426.7 269 435 C280.3 443.3 298.2 461.2 286 467 C273.8 472.8 224.8 466.3 196 470 C167.2 473.7 138.2 481.2 113 489 C87.8 496.8 56.3 506.8 45 517 C33.7 527.2 32.8 550.2 45 550 C57.2 549.8 90.5 525.5 118 516 C145.5 506.5 157 497.3 210 493 C263 488.7 376 501.7 436 490 C496 478.3 543.7 439.7 570 423 C596.3 406.3 588 404.5 594 390 C600 375.5 618.2 339.7 606 336 C593.8 332.3 539.3 357 521 368 C502.7 379 501.3 388 496 402 C490.7 416 495.7 440.3 489 452 C482.3 463.7 474.2 467.8 456 472 C437.8 476.2 397.2 483.3 380 477 C362.8 470.7 349.8 444.8 353 434 C356.2 423.2 384.3 422.7 399 412 C413.7 401.3 429.2 387.2 441 370 C452.8 352.8 462.5 337.2 470 309 C477.5 280.8 480 223.3 486 201 C492 178.7 495.2 184 506 175 C516.8 166 551.3 152.3 551 147Z M296 440 C298.5 434.5 320.7 431.7 330 437 C339.3 442.3 354.5 466.5 352 472 C349.5 477.5 324.3 475.3 315 470 C305.7 464.7 293.5 445.5 296 440Z" fill="#525E57" fill-rule="evenodd"/>
+    </g>
+  </defs>
+
+  <!-- Header text -->
+  <text x="600" y="33" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" font-weight="600" letter-spacing="4" text-anchor="middle" fill="#525E57">ONE REQUEST. TWO APPROACHES.</text>
+
+  <!-- Divider below header -->
+  <line x1="440" y1="42" x2="760" y2="42" stroke="#DFDDD3" stroke-width="0.75" stroke-linecap="round"/>
+
+  <!-- Left card: WITHOUT VCM -->
+  <rect x="40" y="64" width="550" height="368" rx="12" fill="#fff" stroke="#D94B2B" stroke-width="1.5"/>
+
+  <!-- Card header: WITHOUT VCM -->
+  <circle cx="68" cy="96" r="5" fill="#D94B2B"/>
+  <text x="82" y="101" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" fill="#141916">WITHOUT VCM</text>
+
+  <!-- Request label -->
+  <rect x="60" y="120" width="510" height="28" rx="6" fill="#FDF0ED" stroke="#D94B2B" stroke-width="0.75" stroke-opacity="0.35"/>
+  <text x="76" y="140" font-family="'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="400" fill="#525E57">"Fix the Save button on the Profile page."</text>
+
+  <!-- Checklist items -->
+  <!-- Item 1: Rewrites unrelated code -->
+  <circle cx="68" cy="184" r="4" fill="#D94B2B" opacity="0.35"/>
+  <circle cx="68" cy="184" r="1.5" fill="#D94B2B"/>
+  <text x="82" y="189" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="17" fill="#141916">Rewrites unrelated code</text>
+
+  <!-- Item 2: Adds unnecessary dependencies -->
+  <circle cx="68" cy="224" r="4" fill="#D94B2B" opacity="0.35"/>
+  <circle cx="68" cy="224" r="1.5" fill="#D94B2B"/>
+  <text x="82" y="229" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="17" fill="#141916">Adds unnecessary dependencies</text>
+
+  <!-- Item 3: Says "Done" -->
+  <circle cx="68" cy="264" r="4" fill="#D94B2B" opacity="0.35"/>
+  <circle cx="68" cy="264" r="1.5" fill="#D94B2B"/>
+  <text x="82" y="269" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="17" fill="#141916">Says "Done"</text>
+
+  <!-- Item 4: Hides uncertainty -->
+  <circle cx="68" cy="304" r="4" fill="#D94B2B" opacity="0.35"/>
+  <circle cx="68" cy="304" r="1.5" fill="#D94B2B"/>
+  <text x="82" y="309" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="17" fill="#141916">Hides uncertainty</text>
+
+  <!-- VS divider between cards -->
+  <text x="600" y="265" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#DFDDD3">VS</text>
+
+  <!-- Right card: WITH VCM -->
+  <rect x="610" y="64" width="550" height="368" rx="12" fill="#fff" stroke="#1A7A58" stroke-width="1.5"/>
+
+  <!-- Card header: WITH VCM -->
+  <circle cx="638" cy="96" r="5" fill="#1A7A58"/>
+  <text x="652" y="101" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" fill="#141916">WITH VCM</text>
+
+  <!-- Request label -->
+  <rect x="630" y="120" width="510" height="28" rx="6" fill="#ECF5F0" stroke="#1A7A58" stroke-width="0.75" stroke-opacity="0.35"/>
+  <text x="646" y="140" font-family="'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="400" fill="#525E57">"Fix the Save button on the Profile page."</text>
+
+  <!-- Checklist items -->
+  <!-- Item 1: Keeps the fix scoped -->
+  <circle cx="638" cy="184" r="4" fill="#1A7A58" opacity="0.35"/>
+  <circle cx="638" cy="184" r="1.5" fill="#1A7A58"/>
+  <text x="652" y="189" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="17" fill="#141916">Keeps the fix scoped</text>
+
+  <!-- Item 2: Reuses existing solutions -->
+  <circle cx="638" cy="224" r="4" fill="#1A7A58" opacity="0.35"/>
+  <circle cx="638" cy="224" r="1.5" fill="#1A7A58"/>
+  <text x="652" y="229" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="17" fill="#141916">Reuses existing solutions</text>
+
+  <!-- Item 3: Reports what was checked -->
+  <circle cx="638" cy="264" r="4" fill="#1A7A58" opacity="0.35"/>
+  <circle cx="638" cy="264" r="1.5" fill="#1A7A58"/>
+  <text x="652" y="269" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="17" fill="#141916">Reports what was checked</text>
+
+  <!-- Item 4: States what remains unverified -->
+  <circle cx="638" cy="304" r="4" fill="#1A7A58" opacity="0.35"/>
+  <circle cx="638" cy="304" r="1.5" fill="#1A7A58"/>
+  <text x="652" y="309" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="17" fill="#141916">States what remains unverified</text>
+
+  <!-- Footer disclaimer -->
+  <text x="600" y="460" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="13" text-anchor="middle" fill="#525E57" opacity="0.65">Illustrative example · Results vary by model</text>
+
+</svg>
