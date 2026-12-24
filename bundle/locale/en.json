@@ -1,6 +1,0 @@
-{
-  "meta": {
-    "title": "Vibe Code Mode",
-    "description": "Open a new session and choose Vibe Code Mode in the preset selector before sending the first message. It keeps the Standard tools and gives the agent its own coding persona."
-  }
-}
