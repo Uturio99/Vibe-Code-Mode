@@ -51,6 +51,8 @@ There is no build step and no dependency. The skill and command are explicit-inv
 
 Vibe Code Mode is guidance, not a runtime. It applies only while invoked and sets no permanent state.
 
+![Vibe Code Mode workflow: four connected steps — 01 Scope (define what matters), 02 Inspect (understand the existing code), 03 Change (keep edits focused), 04 Verify (show the evidence).](assets/workflow.svg)
+
 1. **Scope** — define what matters. Settle `v1 / Later / Non-goals` for new work, keep `v1` to the smallest complete change, and name what is deferred.
 2. **Inspect** — understand the existing code. Read narrowly, and for bugs check what still works and the rollback path before any risky edit.
 3. **Change** — keep edits focused. Prefer a minimal targeted fix, make small in-scope changes when the mode and permissions allow, and do not widen scope for nearby issues.
