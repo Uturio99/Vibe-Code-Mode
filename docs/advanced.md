@@ -30,6 +30,7 @@ Basic keeps a single agent honest on a scoped request. Advanced is for less supe
 ## Requirements and limitations
 
 - Depends on your own model and provider. Advanced is not a model, does not supply one, and includes no models or API credits.
+- Adaptive delegation and independent verification use subagent tools when the host provides them; without those tools, work proceeds sequentially and anything that could not be independently checked is reported as unverified.
 - Not a runtime or plugin. It does not enforce controls in the host; like Basic, it is guidance the agent follows.
 - No lifetime support promise.
 - Details may change. Nothing here is an invented spec or a commitment to a date.

@@ -57,9 +57,6 @@
   <circle cx="68" cy="304" r="1.5" fill="#D94B2B"/>
   <text x="82" y="309" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="17" fill="#141916">Hides uncertainty</text>
 
-  <!-- VS divider between cards -->
-  <text x="600" y="265" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#DFDDD3">VS</text>
-
   <!-- Right card: WITH VCM -->
   <rect x="610" y="64" width="550" height="368" rx="12" fill="#fff" stroke="#1A7A58" stroke-width="1.5"/>
 
@@ -93,6 +90,6 @@
   <text x="652" y="309" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="17" fill="#141916">States what remains unverified</text>
 
   <!-- Footer disclaimer -->
-  <text x="600" y="460" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="13" text-anchor="middle" fill="#525E57" opacity="0.65">Illustrative example · Results vary by model</text>
+  <text x="600" y="460" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="13" text-anchor="middle" fill="#525E57">Illustrative example · Results vary by model</text>
 
 </svg>

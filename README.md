@@ -62,7 +62,16 @@ The skill works within your current mode and permissions: Plan mode plans withou
 
 ## See It in Action
 
-![Without vs with Vibe Code Mode: two approaches to one request — WITHOUT VCM rewrites unrelated code, adds unnecessary dependencies, says "Done", and hides uncertainty; WITH VCM keeps the fix scoped, reuses existing solutions, reports what was checked, and states what remains unverified; Illustrative example](assets/before-after.svg)
+![Without vs with Vibe Code Mode: two approaches to one request. Illustrative example; results vary by model.](assets/before-after.svg)
+
+| Without VCM | With VCM |
+| --- | --- |
+| Rewrites unrelated code | Keeps the fix scoped |
+| Adds unnecessary dependencies | Reuses existing solutions |
+| Says "Done" | Reports what was checked |
+| Hides uncertainty | States what remains unverified |
+
+The comparison is an illustrative example; results vary by model.
 
 Using the Quick Start request on the Profile page, here is what good Basic behavior looks like (illustrative; responses vary by model):
 
@@ -105,6 +114,8 @@ Advanced is available separately on Agensi for $4.99 as a one-time purchase. It 
 | Failure recovery | — | ✓ |
 | Structured handoff | — | ✓ |
 | **Price** | **Free** | **$4.99 once** |
+
+Adaptive delegation and independent verification use subagent tools when the host provides them; without those tools, work proceeds sequentially and anything that could not be independently checked is reported as unverified.
 
 [Get Vibe Code Mode Advanced on Agensi — $4.99](https://www.agensi.io/skills/vibe-code-mode-advanced)
 
