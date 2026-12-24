@@ -77,6 +77,8 @@ See [docs/examples.md](docs/examples.md) for more scenarios, including Plan mode
 
 ## Verified vs Accepted
 
+![Vibe Code Mode verification pipeline: Implemented (code changed, Agent) connects via a solid rail to Verified (checks passed, Agent), which connects via a dashed rail to Accepted (your decision, Human). Heading: "Verified is not Accepted."](assets/verification.svg)
+
 - **Implemented** — the code was changed.
 - **Verified** — a check was run on the current code and it passed. The agent names the check and the result.
 - **Accepted** — your decision to take the result. Passing checks do not decide product tradeoffs for you.
