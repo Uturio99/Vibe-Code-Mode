@@ -16,4 +16,4 @@
 ### Removed
 
 - Legacy DSH/Crew artifacts removed from the release tree.
-- Advanced is not included in this repository. It is prepared for separate distribution via Agensi and is not yet on sale.
+- Advanced is not included in this repository. It is available separately on Agensi for $4.99 as a one-time purchase. Basic is free, complete, and usable on its own.

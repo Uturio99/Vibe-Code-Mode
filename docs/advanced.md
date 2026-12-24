@@ -1,13 +1,12 @@
 # Advanced
 
-Advanced is the paid companion to Basic. It is described here so you know what it is intended to be. Details below are plans, not finished product claims.
+Advanced is the paid companion to Basic, available separately on Agensi. This page describes what it covers and its acknowledged limitations.
 
 ## Availability
 
 - Not included in this repository. This repository contains Basic only.
-- Prepared for separate distribution via Agensi.
-- Not yet on sale. There is no purchase link yet, and none is posted here.
-- Price when available: $4.99, via Agensi.
+- Available separately on Agensi for $4.99 as a one-time purchase: https://www.agensi.io/skills/vibe-code-mode-advanced
+- Basic is free, complete, and usable on its own.
 
 Advanced is complementary to Basic. It does not require 9router, Ponytail, or Superpowers.
 
@@ -15,9 +14,9 @@ Advanced is complementary to Basic. It does not require 9router, Ponytail, or Su
 
 Hands-off between approval points; evidence at every handoff.
 
-Basic keeps a single agent honest on a scoped request. Advanced is meant for less supervision on complex, multi-step work: do more of the coordination itself between the points where you approve, and hand back evidence rather than bare claims.
+Basic keeps a single agent honest on a scoped request. Advanced is for less supervision on complex, multi-step work: do more of the coordination itself between the points where you approve, and hand back evidence rather than bare claims.
 
-## Intended capabilities
+## Capabilities
 
 - **Research-first decisions**: before writing new code, decide whether to reuse, adapt, or build new, and record the reason.
 - **Risk classification**: classify work from L0 to L4 so heavier process is reserved for riskier changes.
@@ -30,11 +29,13 @@ Basic keeps a single agent honest on a scoped request. Advanced is meant for les
 
 ## Requirements and limitations
 
-- Depends on your own model and provider. Advanced is not a model and does not supply one.
+- Depends on your own model and provider. Advanced is not a model, does not supply one, and includes no models or API credits.
 - Not a runtime or plugin. It does not enforce controls in the host; like Basic, it is guidance the agent follows.
 - No lifetime support promise.
-- Details may change before release. Nothing here is an invented spec or a commitment to a date.
+- Details may change. Nothing here is an invented spec or a commitment to a date.
 
-## If you want to follow along
+## Where to get Advanced
 
-Watch for a verified Agensi listing announcement from Branché Studio. Until then, Basic in this repository is complete and usable on its own.
+Advanced is available on Agensi: https://www.agensi.io/skills/vibe-code-mode-advanced
+
+Basic in this repository is free, complete, and usable on its own.

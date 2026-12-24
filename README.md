@@ -92,20 +92,20 @@ If no check was run, or no check exists, the work is not called Verified.
 
 ## Basic vs Advanced
 
-Basic is free and included in this repository. Advanced is a separate product, distributed separately via Agensi. It is **not included** in this repository and is **not yet on sale**.
+Basic is free, complete, and usable on its own, and included in this repository. Advanced is a separate product, available on [Agensi](https://www.agensi.io/skills/vibe-code-mode-advanced) for $4.99 as a one-time purchase. It is **not included** in this repository.
 
 | | Basic | Advanced |
 | --- | --- | --- |
-| Price | Free | $4.99 via Agensi (not yet on sale) |
-| Where | This repository | Distributed separately; not in this repo |
+| Price | Free | $4.99 via Agensi, one-time purchase |
+| Where | This repository | Separately on Agensi; not in this repo |
 | Changes | Scoped changes, `v1 / Later / Non-goals` | Plus research-first decisions to reuse, adapt, or build new |
 | Fixes | Minimal targeted fixes | Plus failure recovery |
 | Delegation | Delegate only when it clearly helps | Adaptive delegation when subagent tools exist |
 | Context | Read narrowly | Context budgets |
 | Verification | Evidence-first verification | Independent verification and evidence handoff |
-| Dependencies | None | Depends on your own model and provider; no 9router, Ponytail, or Superpowers requirement |
+| Dependencies | None | Depends on your own model and provider, with no models or credits included; no 9router, Ponytail, or Superpowers requirement |
 
-Read [docs/advanced.md](docs/advanced.md) for the honest status and intended capabilities of Advanced.
+Read [docs/advanced.md](docs/advanced.md) for Advanced capabilities and acknowledged limitations.
 
 ## Compatibility
 
@@ -134,7 +134,7 @@ No. Auto-invoke is off. You invoke `/vibe-code-mode` explicitly.
 A check was run on the current code and passed. It does not mean you approved the change; that is **Accepted**.
 
 **Is Advanced included?**
-No. Advanced is prepared for separate distribution via Agensi and is not yet on sale. This repository contains Basic only.
+No. Advanced is available separately on Agensi for $4.99 as a one-time purchase. This repository contains Basic only, and Basic is free, complete, and usable on its own.
 
 ## Links
 
